@@ -99,74 +99,272 @@
   },
   {
    "attributes": {
-    "OUTAGE_ID": "432725",
-    "CURRENT_ETOR": 1797823800000,
-    "OUTAGE_START": 1797787112000,
-    "EST_CUSTOMERS": 10,
-    "OUTAGE_CAUSE": null,
-    "CREW_CURRENT_STATUS": "Awaiting T-Man",
-    "LAST_UPDATE": 1797787117000,
-    "OUTAGE_START_TEXT": "2026-12-20T17:18:32Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T17:18:37Z",
-    "CURRENT_ETOR_TEXT": "2026-12-21T03:30:00Z"
-   },
-   "geometry": {
-    "x": -13590500.639,
-    "y": 4491575.8158000037
-   }
-  },
-  {
-   "attributes": {
-    "OUTAGE_ID": "432745",
-    "CURRENT_ETOR": 1797796800000,
-    "OUTAGE_START": 1797790200000,
-    "EST_CUSTOMERS": 3,
-    "OUTAGE_CAUSE": "PLNND SHUTDOWN",
-    "CREW_CURRENT_STATUS": "Crew On Site",
-    "LAST_UPDATE": 1797792017000,
-    "OUTAGE_START_TEXT": "2026-12-20T18:10:00Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T18:40:17Z",
-    "CURRENT_ETOR_TEXT": "2026-12-20T20:00:00Z"
-   },
-   "geometry": {
-    "x": -13612966.614599999,
-    "y": 4501044.5191000029
-   }
-  },
-  {
-   "attributes": {
-    "OUTAGE_ID": "432755",
-    "CURRENT_ETOR": 1797823800000,
-    "OUTAGE_START": 1797792176000,
-    "EST_CUSTOMERS": 1,
-    "OUTAGE_CAUSE": null,
-    "CREW_CURRENT_STATUS": "T-Man Enroute",
-    "LAST_UPDATE": 1797792438000,
-    "OUTAGE_START_TEXT": "2026-12-20T18:42:56Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T18:47:18Z",
-    "CURRENT_ETOR_TEXT": "2026-12-21T03:30:00Z"
-   },
-   "geometry": {
-    "x": -13337897.405099999,
-    "y": 4410252.824500002
-   }
-  },
-  {
-   "attributes": {
     "OUTAGE_ID": "432758",
     "CURRENT_ETOR": null,
     "OUTAGE_START": 1797792212000,
     "EST_CUSTOMERS": 58,
     "OUTAGE_CAUSE": "STORM",
-    "CREW_CURRENT_STATUS": "Awaiting T-Man",
-    "LAST_UPDATE": 1797792358000,
+    "CREW_CURRENT_STATUS": "T-Man Enroute",
+    "LAST_UPDATE": 1797798626000,
     "OUTAGE_START_TEXT": "2026-12-20T18:43:32Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T18:45:58Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T20:30:26Z",
     "CURRENT_ETOR_TEXT": null
    },
    "geometry": {
     "x": -13800523.4977,
     "y": 4928844.6771000028
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432785",
+    "CURRENT_ETOR": 1797821100000,
+    "OUTAGE_START": 1797795726000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "PATROLLING",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797798629000,
+    "OUTAGE_START_TEXT": "2026-12-20T19:42:06Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T20:30:29Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T02:45:00Z"
+   },
+   "geometry": {
+    "x": -13578030.6536,
+    "y": 4469751.0467000008
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432837",
+    "CURRENT_ETOR": 1797816600000,
+    "OUTAGE_START": 1797797619000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "Awaiting Investigation",
+    "CREW_CURRENT_STATUS": "Awaiting Crew",
+    "LAST_UPDATE": 1797802973000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:13:39Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:42:53Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T01:30:00Z"
+   },
+   "geometry": {
+    "x": -13593711.207,
+    "y": 4565550.1930999979
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432863",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797798778000,
+    "EST_CUSTOMERS": 6,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797798833000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:32:58Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T20:33:53Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13811042.627999999,
+    "y": 4943597.5609000027
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432864",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797798839000,
+    "EST_CUSTOMERS": 4,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797798846000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:33:59Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T20:34:06Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13826013.638,
+    "y": 4957973.4209999964
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432941",
+    "CURRENT_ETOR": 1797817500000,
+    "OUTAGE_START": 1797799688000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797799690000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:48:08Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T20:48:10Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T01:45:00Z"
+   },
+   "geometry": {
+    "x": -13580387.4002,
+    "y": 4472611.1521999985
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432971",
+    "CURRENT_ETOR": 1797818400000,
+    "OUTAGE_START": 1797800626000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "TREE CONTACT",
+    "CREW_CURRENT_STATUS": "Crew Enroute",
+    "LAST_UPDATE": 1797803911000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:03:46Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:58:31Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T02:00:00Z"
+   },
+   "geometry": {
+    "x": -13781408.4912,
+    "y": 4781993.5895000026
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433005",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797801606000,
+    "EST_CUSTOMERS": 178,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803447000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:20:06Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:50:47Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13764489.1335,
+    "y": 5019234.7348999977
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433037",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797801979000,
+    "EST_CUSTOMERS": 14,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802075000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:26:19Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:27:55Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13835768.0692,
+    "y": 4939027.0345000029
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433149",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802712000,
+    "EST_CUSTOMERS": 130,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "T-Man Enroute",
+    "LAST_UPDATE": 1797804021000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:38:32Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:00:21Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13808346.043,
+    "y": 4982572.5207000002
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433225",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802545000,
+    "EST_CUSTOMERS": 2331,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804302000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:35:45Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:05:02Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13811152.2404,
+    "y": 4999940.8410999998
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433239",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803665000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803666000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:54:25Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:54:26Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13821187.263500001,
+    "y": 4980689.9588000029
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433253",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803831000,
+    "EST_CUSTOMERS": 14,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804338000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:57:11Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:05:38Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13822079.781399999,
+    "y": 4978522.3787999973
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433278",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797804336000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804338000,
+    "OUTAGE_START_TEXT": "2026-12-20T22:05:36Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:05:38Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13562537.107999999,
+    "y": 4832797.4754000008
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433285",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797804385000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804388000,
+    "OUTAGE_START_TEXT": "2026-12-20T22:06:25Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:06:28Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13828735.332899999,
+    "y": 4959869.8096999973
    }
   },
   {
@@ -207,52 +405,34 @@
   },
   {
    "attributes": {
-    "OUTAGE_ID": "432701",
-    "CURRENT_ETOR": 1797800400000,
-    "OUTAGE_START": 1797783647000,
-    "EST_CUSTOMERS": 1,
-    "OUTAGE_CAUSE": "PATROLLING",
-    "CREW_CURRENT_STATUS": "T-Man On Site",
-    "LAST_UPDATE": 1797791623000,
-    "OUTAGE_START_TEXT": "2026-12-20T16:20:47Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T18:33:43Z",
-    "CURRENT_ETOR_TEXT": "2026-12-20T21:00:00Z"
-   },
-   "geometry": {
-    "x": -13648442.0088,
-    "y": 4614699.5465999991
-   }
-  },
-  {
-   "attributes": {
     "OUTAGE_ID": "432726",
-    "CURRENT_ETOR": null,
+    "CURRENT_ETOR": 1797813000000,
     "OUTAGE_START": 1797787080000,
-    "EST_CUSTOMERS": 10,
-    "OUTAGE_CAUSE": "STORM",
-    "CREW_CURRENT_STATUS": "T-Man On Site",
-    "LAST_UPDATE": 1797787897000,
+    "EST_CUSTOMERS": 2,
+    "OUTAGE_CAUSE": "TREE CONTACT",
+    "CREW_CURRENT_STATUS": "Awaiting Crew",
+    "LAST_UPDATE": 1797796077000,
     "OUTAGE_START_TEXT": "2026-12-20T17:18:00Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T17:31:37Z",
-    "CURRENT_ETOR_TEXT": null
+    "LAST_UPDATE_TEXT": "2026-12-20T19:47:57Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T00:30:00Z"
    },
    "geometry": {
-    "x": -13796551.363699999,
-    "y": 4936799.4008999988
+    "x": -13797947.6701,
+    "y": 4935684.6513999999
    }
   },
   {
    "attributes": {
     "OUTAGE_ID": "432733",
-    "CURRENT_ETOR": 1797803100000,
+    "CURRENT_ETOR": 1797810300000,
     "OUTAGE_START": 1797787980000,
     "EST_CUSTOMERS": 18,
     "OUTAGE_CAUSE": "PATROLLING",
     "CREW_CURRENT_STATUS": "T-Man On Site",
-    "LAST_UPDATE": 1797792543000,
+    "LAST_UPDATE": 1797802527000,
     "OUTAGE_START_TEXT": "2026-12-20T17:33:00Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T18:49:03Z",
-    "CURRENT_ETOR_TEXT": "2026-12-20T21:45:00Z"
+    "LAST_UPDATE_TEXT": "2026-12-20T21:35:27Z",
+    "CURRENT_ETOR_TEXT": "2026-12-20T23:45:00Z"
    },
    "geometry": {
     "x": -13445861.1587,
@@ -261,34 +441,16 @@
   },
   {
    "attributes": {
-    "OUTAGE_ID": "432747",
-    "CURRENT_ETOR": 1797806700000,
-    "OUTAGE_START": 1797790642000,
-    "EST_CUSTOMERS": 1,
-    "OUTAGE_CAUSE": "PATROLLING",
-    "CREW_CURRENT_STATUS": "T-Man On Site",
-    "LAST_UPDATE": 1797793251000,
-    "OUTAGE_START_TEXT": "2026-12-20T18:17:22Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T19:00:51Z",
-    "CURRENT_ETOR_TEXT": "2026-12-20T22:45:00Z"
-   },
-   "geometry": {
-    "x": -13664236.425900001,
-    "y": 4651211.110299997
-   }
-  },
-  {
-   "attributes": {
     "OUTAGE_ID": "432749",
-    "CURRENT_ETOR": 1797803100000,
+    "CURRENT_ETOR": 1797816540000,
     "OUTAGE_START": 1797790919000,
     "EST_CUSTOMERS": 12,
-    "OUTAGE_CAUSE": null,
-    "CREW_CURRENT_STATUS": "T-Man Enroute",
-    "LAST_UPDATE": 1797791924000,
+    "OUTAGE_CAUSE": "EMERG REPAIRS",
+    "CREW_CURRENT_STATUS": "Crew On Site",
+    "LAST_UPDATE": 1797802218000,
     "OUTAGE_START_TEXT": "2026-12-20T18:21:59Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T18:38:44Z",
-    "CURRENT_ETOR_TEXT": "2026-12-20T21:45:00Z"
+    "LAST_UPDATE_TEXT": "2026-12-20T21:30:18Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T01:29:00Z"
    },
    "geometry": {
     "x": -13539567.7476,
@@ -297,70 +459,394 @@
   },
   {
    "attributes": {
-    "OUTAGE_ID": "432764",
-    "CURRENT_ETOR": null,
-    "OUTAGE_START": 1797793128000,
+    "OUTAGE_ID": "432802",
+    "CURRENT_ETOR": 1797822900000,
+    "OUTAGE_START": 1797796855000,
     "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "PATROLLING",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797801378000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:00:55Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:16:18Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T03:15:00Z"
+   },
+   "geometry": {
+    "x": -13632756.821699999,
+    "y": 4543547.7858000025
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432919",
+    "CURRENT_ETOR": 1797818400000,
+    "OUTAGE_START": 1797799211000,
+    "EST_CUSTOMERS": 14,
     "OUTAGE_CAUSE": null,
     "CREW_CURRENT_STATUS": "Awaiting T-Man",
-    "LAST_UPDATE": 1797793134000,
-    "OUTAGE_START_TEXT": "2026-12-20T18:58:48Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T18:58:54Z",
+    "LAST_UPDATE": 1797799427000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:40:11Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T20:43:47Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T02:00:00Z"
+   },
+   "geometry": {
+    "x": -13613170.247000001,
+    "y": 4559367.4236999974
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432921",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797799247000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797799261000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:40:47Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T20:41:01Z",
     "CURRENT_ETOR_TEXT": null
    },
    "geometry": {
-    "x": -13586509.01,
-    "y": 4521363.0069999993
+    "x": -13815313.275699999,
+    "y": 4938188.6076000035
    }
   },
   {
    "attributes": {
-    "OUTAGE_ID": "432641",
-    "CURRENT_ETOR": 1797804900000,
-    "OUTAGE_START": 1797768351000,
-    "EST_CUSTOMERS": 59,
-    "OUTAGE_CAUSE": "TREE CONTACT",
-    "CREW_CURRENT_STATUS": "Crew On Site",
-    "LAST_UPDATE": 1797778878000,
-    "OUTAGE_START_TEXT": "2026-12-20T12:05:51Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T15:01:18Z",
-    "CURRENT_ETOR_TEXT": "2026-12-20T22:15:00Z"
-   },
-   "geometry": {
-    "x": -13601286.793299999,
-    "y": 4500664.0820999965
-   }
-  },
-  {
-   "attributes": {
-    "OUTAGE_ID": "432669",
-    "CURRENT_ETOR": 1797801300000,
-    "OUTAGE_START": 1797778899000,
+    "OUTAGE_ID": "432940",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797799618000,
     "EST_CUSTOMERS": 1,
-    "OUTAGE_CAUSE": "NG CONNECTION",
-    "CREW_CURRENT_STATUS": "Crew Enroute",
-    "LAST_UPDATE": 1797792589000,
-    "OUTAGE_START_TEXT": "2026-12-20T15:01:39Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T18:49:49Z",
-    "CURRENT_ETOR_TEXT": "2026-12-20T21:15:00Z"
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797799621000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:46:58Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T20:47:01Z",
+    "CURRENT_ETOR_TEXT": null
    },
    "geometry": {
-    "x": -13336582.8664,
-    "y": 4414131.2933999971
+    "x": -13831917.587200001,
+    "y": 4964118.4776000008
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432944",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797799787000,
+    "EST_CUSTOMERS": 23,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797799806000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:49:47Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T20:50:06Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13814118.4761,
+    "y": 4993694.248999998
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432949",
+    "CURRENT_ETOR": 1797813000000,
+    "OUTAGE_START": 1797799883000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "PATROLLING",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797800787000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:51:23Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:06:27Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T00:30:00Z"
+   },
+   "geometry": {
+    "x": -13588620.713,
+    "y": 4536790.7700999975
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432956",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797800036000,
+    "EST_CUSTOMERS": 81,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803767000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:53:56Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:56:07Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13813552.2246,
+    "y": 5046613.4943000004
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432958",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797800171000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797800171000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:56:11Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T20:56:11Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13745907.630800001,
+    "y": 4735588.0665000007
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432966",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797800451000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797800482000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:00:51Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:01:22Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13824049.6361,
+    "y": 4964360.3900000006
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432978",
+    "CURRENT_ETOR": 1797831900000,
+    "OUTAGE_START": 1797801086000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797801311000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:11:26Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:15:11Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T05:45:00Z"
+   },
+   "geometry": {
+    "x": -13295762.6107,
+    "y": 4302145.8825000003
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433026",
+    "CURRENT_ETOR": 1797819300000,
+    "OUTAGE_START": 1797801720000,
+    "EST_CUSTOMERS": 961,
+    "OUTAGE_CAUSE": "PATROLLING",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797803879000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:22:00Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:57:59Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T02:15:00Z"
+   },
+   "geometry": {
+    "x": -13635492.896200001,
+    "y": 4532784.1617000028
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433049",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802139000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802144000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:28:59Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:29:04Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13769453.7632,
+    "y": 5023049.7582999989
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433104",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802501000,
+    "EST_CUSTOMERS": 50,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "T-Man Enroute",
+    "LAST_UPDATE": 1797803887000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:35:01Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:58:07Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13736685.940099999,
+    "y": 4786043.0075000003
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433172",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797799023000,
+    "EST_CUSTOMERS": 1904,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804312000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:37:03Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:05:12Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13805220.5374,
+    "y": 5002358.1647000015
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433192",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803056000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803061000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:44:16Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:44:21Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13748680.164900001,
+    "y": 4820359.9516000003
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433226",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803382000,
+    "EST_CUSTOMERS": 43,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "T-Man Enroute",
+    "LAST_UPDATE": 1797803436000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:49:42Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:50:36Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13695003.2499,
+    "y": 4646735.7128999978
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433243",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803712000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803717000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:55:12Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:55:17Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13820563.0864,
+    "y": 4982019.9716000035
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433251",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803826000,
+    "EST_CUSTOMERS": 2,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803831000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:57:06Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:57:11Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13800698.366599999,
+    "y": 4981495.4664999992
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433260",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803973000,
+    "EST_CUSTOMERS": 138,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804203000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:59:33Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:03:23Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13718599.0317,
+    "y": 4762379.940700002
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433261",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803910000,
+    "EST_CUSTOMERS": 42,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804283000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:58:30Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:04:43Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13818713.953200001,
+    "y": 5035080.9958999977
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433284",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797804378000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804382000,
+    "OUTAGE_START_TEXT": "2026-12-20T22:06:18Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:06:22Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13478814.8116,
+    "y": 4239073.878200002
    }
   },
   {
    "attributes": {
     "OUTAGE_ID": "432691",
-    "CURRENT_ETOR": 1797799500000,
+    "CURRENT_ETOR": 1797818400000,
     "OUTAGE_START": 1797782143000,
     "EST_CUSTOMERS": 4,
     "OUTAGE_CAUSE": null,
     "CREW_CURRENT_STATUS": "Awaiting T-Man",
-    "LAST_UPDATE": 1797783098000,
+    "LAST_UPDATE": 1797799253000,
     "OUTAGE_START_TEXT": "2026-12-20T15:55:43Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T16:11:38Z",
-    "CURRENT_ETOR_TEXT": "2026-12-20T20:45:00Z"
+    "LAST_UPDATE_TEXT": "2026-12-20T20:40:53Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T02:00:00Z"
    },
    "geometry": {
     "x": -13596370.427200001,
@@ -369,290 +855,1370 @@
   },
   {
    "attributes": {
-    "OUTAGE_ID": "432711",
-    "CURRENT_ETOR": 1797806700000,
-    "OUTAGE_START": 1797784575000,
-    "EST_CUSTOMERS": 4,
+    "OUTAGE_ID": "432851",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797797590000,
+    "EST_CUSTOMERS": 250,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797804318000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:13:10Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:05:18Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13798627.3137,
+    "y": 4873508.3025999963
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432916",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797799201000,
+    "EST_CUSTOMERS": 6,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803471000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:40:01Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:51:11Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13823241.8006,
+    "y": 4942276.7030000016
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432920",
+    "CURRENT_ETOR": 1797818400000,
+    "OUTAGE_START": 1797798822000,
+    "EST_CUSTOMERS": 11,
+    "OUTAGE_CAUSE": "EMERG REPAIRS",
+    "CREW_CURRENT_STATUS": "Awaiting Crew",
+    "LAST_UPDATE": 1797803143000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:33:42Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:45:43Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T02:00:00Z"
+   },
+   "geometry": {
+    "x": -13815117.3739,
+    "y": 4937897.6812999994
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432985",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797801266000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797801267000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:14:26Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:14:27Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13820364.061999999,
+    "y": 4942354.6208000034
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432991",
+    "CURRENT_ETOR": 1797817500000,
+    "OUTAGE_START": 1797801373000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "PATROLLING",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797804029000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:16:13Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:00:29Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T01:45:00Z"
+   },
+   "geometry": {
+    "x": -13564632.232999999,
+    "y": 4484811.5350999981
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433042",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802065000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802071000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:27:45Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:27:51Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13821002.3749,
+    "y": 4983416.8713999987
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433056",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802193000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802194000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:29:53Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:29:54Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13746529.7322,
+    "y": 4882780.3440999985
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433057",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802084000,
+    "EST_CUSTOMERS": 1254,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804127000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:28:04Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:02:07Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13815008.7685,
+    "y": 5006393.4509000033
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433064",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802254000,
+    "EST_CUSTOMERS": 28,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797802423000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:30:54Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:33:43Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13697615.629700001,
+    "y": 4682609.9113000035
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433096",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797801341000,
+    "EST_CUSTOMERS": 954,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803451000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:15:41Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:50:51Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13783002.6044,
+    "y": 4883930.2826000005
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433116",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802611000,
+    "EST_CUSTOMERS": 8,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802619000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:36:51Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:36:59Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13824492.4024,
+    "y": 4979235.4921000004
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433144",
+    "CURRENT_ETOR": 1797821100000,
+    "OUTAGE_START": 1797802810000,
+    "EST_CUSTOMERS": 1,
     "OUTAGE_CAUSE": null,
     "CREW_CURRENT_STATUS": "Awaiting T-Man",
-    "LAST_UPDATE": 1797784596000,
-    "OUTAGE_START_TEXT": "2026-12-20T16:36:15Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T16:36:36Z",
+    "LAST_UPDATE": 1797802814000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:40:10Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:40:14Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T02:45:00Z"
+   },
+   "geometry": {
+    "x": -13561105.2689,
+    "y": 4490177.0490000024
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433150",
+    "CURRENT_ETOR": 1797839100000,
+    "OUTAGE_START": 1797802904000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "T-Man Enroute",
+    "LAST_UPDATE": 1797802908000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:41:44Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:41:48Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T07:45:00Z"
+   },
+   "geometry": {
+    "x": -13606954.601500001,
+    "y": 4663348.007600002
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433153",
+    "CURRENT_ETOR": 1797832800000,
+    "OUTAGE_START": 1797802903000,
+    "EST_CUSTOMERS": 61,
+    "OUTAGE_CAUSE": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803781000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:41:43Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:56:21Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T06:00:00Z"
+   },
+   "geometry": {
+    "x": -13567834.1438,
+    "y": 4787855.9963999987
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433205",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797801696000,
+    "EST_CUSTOMERS": 261,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804302000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:21:36Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:05:02Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13808844.999499999,
+    "y": 5061020.4288000017
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433209",
+    "CURRENT_ETOR": 1797818400000,
+    "OUTAGE_START": 1797803281000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": null,
+    "CREW_CURRENT_STATUS": "T-Man Enroute",
+    "LAST_UPDATE": 1797803285000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:48:01Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:48:05Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T02:00:00Z"
+   },
+   "geometry": {
+    "x": -13568763.513500001,
+    "y": 4434600.994099997
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433214",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802560000,
+    "EST_CUSTOMERS": 206,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "T-Man Enroute",
+    "LAST_UPDATE": 1797803921000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:36:00Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:58:41Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13748861.867800001,
+    "y": 4820606.0882000029
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433222",
+    "CURRENT_ETOR": 1797831000000,
+    "OUTAGE_START": 1797802822000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803364000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:40:22Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:49:24Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T05:30:00Z"
+   },
+   "geometry": {
+    "x": -13634504.4486,
+    "y": 4535953.9597999975
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433228",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803456000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803456000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:50:56Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:50:56Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13686916.9068,
+    "y": 4645920.3669999987
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433232",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803528000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803531000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:52:08Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:52:11Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13684845.530200001,
+    "y": 4646732.494599998
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433236",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803585000,
+    "EST_CUSTOMERS": 9,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803866000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:53:05Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:57:46Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13686041.3663,
+    "y": 4648042.6164000034
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433238",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803641000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803646000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:54:01Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:54:06Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13822026.952199999,
+    "y": 4983272.295599997
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433244",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803711000,
+    "EST_CUSTOMERS": 7,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797804026000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:55:11Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:00:26Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13676274.1217,
+    "y": 4640204.3857999966
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433246",
+    "CURRENT_ETOR": 1797836400000,
+    "OUTAGE_START": 1797800160000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804066000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:56:00Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:01:06Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T07:00:00Z"
+   },
+   "geometry": {
+    "x": -13504226.608100001,
+    "y": 4582083.5780000016
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433258",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803895000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803899000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:58:15Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:58:19Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13571198.5836,
+    "y": 4475864.5498000011
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433259",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803902000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803906000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:58:22Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:58:26Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13819898.673700001,
+    "y": 4974148.806400001
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433270",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797804127000,
+    "EST_CUSTOMERS": 37,
+    "OUTAGE_CAUSE": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804261000,
+    "OUTAGE_START_TEXT": "2026-12-20T22:02:07Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:04:21Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13481717.166099999,
+    "y": 4543601.7629000023
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432778",
+    "CURRENT_ETOR": 1797806700000,
+    "OUTAGE_START": 1797795120000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797795123000,
+    "OUTAGE_START_TEXT": "2026-12-20T19:32:00Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T19:32:03Z",
     "CURRENT_ETOR_TEXT": "2026-12-20T22:45:00Z"
    },
    "geometry": {
-    "x": -13575806.379799999,
-    "y": 4543649.7474000007
+    "x": -13634089.051100001,
+    "y": 4524627.4734999985
    }
   },
   {
    "attributes": {
-    "OUTAGE_ID": "432716",
-    "CURRENT_ETOR": 1797796800000,
-    "OUTAGE_START": 1797784865000,
-    "EST_CUSTOMERS": 13,
-    "OUTAGE_CAUSE": "PLNND SHUTDOWN",
-    "CREW_CURRENT_STATUS": "Awaiting T-Man",
-    "LAST_UPDATE": 1797786020000,
-    "OUTAGE_START_TEXT": "2026-12-20T16:41:05Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T17:00:20Z",
-    "CURRENT_ETOR_TEXT": "2026-12-20T20:00:00Z"
-   },
-   "geometry": {
-    "x": -13573556.0581,
-    "y": 4478399.4223999977
-   }
-  },
-  {
-   "attributes": {
-    "OUTAGE_ID": "432732",
-    "CURRENT_ETOR": 1797823800000,
-    "OUTAGE_START": 1797787877000,
-    "EST_CUSTOMERS": 1,
-    "OUTAGE_CAUSE": null,
-    "CREW_CURRENT_STATUS": "T-Man Enroute",
-    "LAST_UPDATE": 1797787882000,
-    "OUTAGE_START_TEXT": "2026-12-20T17:31:17Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T17:31:22Z",
-    "CURRENT_ETOR_TEXT": "2026-12-21T03:30:00Z"
-   },
-   "geometry": {
-    "x": -13631883.6018,
-    "y": 4543631.7650000006
-   }
-  },
-  {
-   "attributes": {
-    "OUTAGE_ID": "432761",
+    "OUTAGE_ID": "432794",
     "CURRENT_ETOR": null,
-    "OUTAGE_START": 1797792591000,
-    "EST_CUSTOMERS": 78,
+    "OUTAGE_START": 1797795930000,
+    "EST_CUSTOMERS": 132,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797796595000,
+    "OUTAGE_START_TEXT": "2026-12-20T19:45:30Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T19:56:35Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13815344.3334,
+    "y": 4939202.9654999971
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432839",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797797136000,
+    "EST_CUSTOMERS": 1483,
+    "OUTAGE_CAUSE": "EMERG REPAIRS",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803591000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:05:36Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:53:11Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13834528.7895,
+    "y": 4951970.3198999986
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432854",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797798310000,
+    "EST_CUSTOMERS": 41,
     "OUTAGE_CAUSE": "STORM",
     "CREW_CURRENT_STATUS": "T-Man Enroute",
-    "LAST_UPDATE": 1797793179000,
-    "OUTAGE_START_TEXT": "2026-12-20T18:49:51Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T18:59:39Z",
+    "LAST_UPDATE": 1797802118000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:25:10Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:28:38Z",
     "CURRENT_ETOR_TEXT": null
    },
    "geometry": {
-    "x": -13813927.3825,
-    "y": 4995003.3876999989
+    "x": -13829111.2619,
+    "y": 4963155.1824000031
    }
   },
   {
    "attributes": {
-    "OUTAGE_ID": "432630",
-    "CURRENT_ETOR": 1797807600000,
-    "OUTAGE_START": 1797761940000,
-    "EST_CUSTOMERS": 81,
-    "OUTAGE_CAUSE": "THRD PARTY",
-    "CREW_CURRENT_STATUS": "Crew On Site",
-    "LAST_UPDATE": 1797781917000,
-    "OUTAGE_START_TEXT": "2026-12-20T10:19:00Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T15:51:57Z",
-    "CURRENT_ETOR_TEXT": "2026-12-20T23:00:00Z"
+    "OUTAGE_ID": "432856",
+    "CURRENT_ETOR": 1797818400000,
+    "OUTAGE_START": 1797798660000,
+    "EST_CUSTOMERS": 198,
+    "OUTAGE_CAUSE": "EMERG REPAIRS",
+    "CREW_CURRENT_STATUS": "Awaiting Crew",
+    "LAST_UPDATE": 1797803361000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:31:00Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:49:21Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T02:00:00Z"
    },
    "geometry": {
-    "x": -13352672.649700001,
-    "y": 4360179.442400001
+    "x": -13797924.774500001,
+    "y": 4926890.9525000006
    }
   },
   {
    "attributes": {
-    "OUTAGE_ID": "432659",
-    "CURRENT_ETOR": 1797813000000,
-    "OUTAGE_START": 1797776522000,
-    "EST_CUSTOMERS": 3,
-    "OUTAGE_CAUSE": "REPLCE TXFMR",
-    "CREW_CURRENT_STATUS": "Crew On Site",
-    "LAST_UPDATE": 1797781571000,
-    "OUTAGE_START_TEXT": "2026-12-20T14:22:02Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T15:46:11Z",
-    "CURRENT_ETOR_TEXT": "2026-12-21T00:30:00Z"
-   },
-   "geometry": {
-    "x": -13384509.7556,
-    "y": 4096664.1882999986
-   }
-  },
-  {
-   "attributes": {
-    "OUTAGE_ID": "432710",
-    "CURRENT_ETOR": 1797811200000,
-    "OUTAGE_START": 1797784513000,
-    "EST_CUSTOMERS": 26,
-    "OUTAGE_CAUSE": "PLNND SHUTDOWN",
-    "CREW_CURRENT_STATUS": "Crew On Site",
-    "LAST_UPDATE": 1797787653000,
-    "OUTAGE_START_TEXT": "2026-12-20T16:35:13Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T17:27:33Z",
-    "CURRENT_ETOR_TEXT": "2026-12-21T00:00:00Z"
-   },
-   "geometry": {
-    "x": -13573556.0581,
-    "y": 4478399.4223999977
-   }
-  },
-  {
-   "attributes": {
-    "OUTAGE_ID": "432738",
-    "CURRENT_ETOR": 1797800400000,
-    "OUTAGE_START": 1797789037000,
-    "EST_CUSTOMERS": 1,
-    "OUTAGE_CAUSE": null,
-    "CREW_CURRENT_STATUS": "Awaiting T-Man",
-    "LAST_UPDATE": 1797789042000,
-    "OUTAGE_START_TEXT": "2026-12-20T17:50:37Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T17:50:42Z",
-    "CURRENT_ETOR_TEXT": "2026-12-20T21:00:00Z"
-   },
-   "geometry": {
-    "x": -13651524.4342,
-    "y": 4610007.2788000032
-   }
-  },
-  {
-   "attributes": {
-    "OUTAGE_ID": "432742",
-    "CURRENT_ETOR": 1797811200000,
-    "OUTAGE_START": 1797789700000,
-    "EST_CUSTOMERS": 1,
-    "OUTAGE_CAUSE": null,
-    "CREW_CURRENT_STATUS": "Awaiting T-Man",
-    "LAST_UPDATE": 1797789703000,
-    "OUTAGE_START_TEXT": "2026-12-20T18:01:40Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T18:01:43Z",
-    "CURRENT_ETOR_TEXT": "2026-12-21T00:00:00Z"
-   },
-   "geometry": {
-    "x": -13461585.3332,
-    "y": 4452489.5527999997
-   }
-  },
-  {
-   "attributes": {
-    "OUTAGE_ID": "432746",
-    "CURRENT_ETOR": 1797807600000,
-    "OUTAGE_START": 1797790470000,
-    "EST_CUSTOMERS": 1,
-    "OUTAGE_CAUSE": "PATROLLING",
-    "CREW_CURRENT_STATUS": "T-Man On Site",
-    "LAST_UPDATE": 1797792750000,
-    "OUTAGE_START_TEXT": "2026-12-20T18:14:30Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T18:52:30Z",
-    "CURRENT_ETOR_TEXT": "2026-12-20T23:00:00Z"
-   },
-   "geometry": {
-    "x": -13593444.3094,
-    "y": 4535881.7555999979
-   }
-  },
-  {
-   "attributes": {
-    "OUTAGE_ID": "432753",
-    "CURRENT_ETOR": 1797811200000,
-    "OUTAGE_START": 1797791935000,
-    "EST_CUSTOMERS": 1,
-    "OUTAGE_CAUSE": null,
-    "CREW_CURRENT_STATUS": "T-Man Enroute",
-    "LAST_UPDATE": 1797791939000,
-    "OUTAGE_START_TEXT": "2026-12-20T18:38:55Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T18:38:59Z",
-    "CURRENT_ETOR_TEXT": "2026-12-21T00:00:00Z"
-   },
-   "geometry": {
-    "x": -13593015.657099999,
-    "y": 4564591.5756999999
-   }
-  },
-  {
-   "attributes": {
-    "OUTAGE_ID": "432754",
-    "CURRENT_ETOR": 1797813000000,
-    "OUTAGE_START": 1797792008000,
-    "EST_CUSTOMERS": 1,
-    "OUTAGE_CAUSE": null,
-    "CREW_CURRENT_STATUS": "T-Man Enroute",
-    "LAST_UPDATE": 1797792016000,
-    "OUTAGE_START_TEXT": "2026-12-20T18:40:08Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T18:40:16Z",
-    "CURRENT_ETOR_TEXT": "2026-12-21T00:30:00Z"
-   },
-   "geometry": {
-    "x": -13335955.921500001,
-    "y": 4409737.7409000024
-   }
-  },
-  {
-   "attributes": {
-    "OUTAGE_ID": "432763",
+    "OUTAGE_ID": "432873",
     "CURRENT_ETOR": null,
-    "OUTAGE_START": 1797792849000,
-    "EST_CUSTOMERS": 1,
-    "OUTAGE_CAUSE": null,
-    "CREW_CURRENT_STATUS": "Awaiting T-Man",
-    "LAST_UPDATE": 1797792855000,
-    "OUTAGE_START_TEXT": "2026-12-20T18:54:09Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T18:54:15Z",
+    "OUTAGE_START": 1797798840000,
+    "EST_CUSTOMERS": 1492,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797804222000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:34:00Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:03:42Z",
     "CURRENT_ETOR_TEXT": null
    },
    "geometry": {
-    "x": -13627312.0199,
-    "y": 4541145.566200003
+    "x": -13817478.070900001,
+    "y": 5021861.9482000023
    }
   },
   {
    "attributes": {
-    "OUTAGE_ID": "432723",
-    "CURRENT_ETOR": 1797813000000,
-    "OUTAGE_START": 1797786903000,
+    "OUTAGE_ID": "432883",
+    "CURRENT_ETOR": 1797824700000,
+    "OUTAGE_START": 1797799003000,
+    "EST_CUSTOMERS": 26,
+    "OUTAGE_CAUSE": "PATROLLING",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797802120000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:36:43Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:28:40Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T03:45:00Z"
+   },
+   "geometry": {
+    "x": -13332877.015000001,
+    "y": 4407196.7075000033
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432981",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797801116000,
+    "EST_CUSTOMERS": 53,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797804283000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:11:56Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:04:43Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13770178.833799999,
+    "y": 5027102.1453000009
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433033",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797801720000,
+    "EST_CUSTOMERS": 51,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802039000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:22:00Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:27:19Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13779604.809999999,
+    "y": 4889796.2466999963
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433047",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802115000,
     "EST_CUSTOMERS": 1,
-    "OUTAGE_CAUSE": "PATROLLING",
-    "CREW_CURRENT_STATUS": "T-Man On Site",
-    "LAST_UPDATE": 1797791324000,
-    "OUTAGE_START_TEXT": "2026-12-20T17:15:03Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T18:28:44Z",
-    "CURRENT_ETOR_TEXT": "2026-12-21T00:30:00Z"
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802119000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:28:35Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:28:39Z",
+    "CURRENT_ETOR_TEXT": null
    },
    "geometry": {
-    "x": -13621386.163699999,
-    "y": 4515102.6947999969
+    "x": -13826654.774799999,
+    "y": 4971431.5904999971
    }
   },
   {
    "attributes": {
-    "OUTAGE_ID": "432743",
-    "CURRENT_ETOR": 1797815700000,
-    "OUTAGE_START": 1797789780000,
-    "EST_CUSTOMERS": 20,
-    "OUTAGE_CAUSE": "PATROLLING",
-    "CREW_CURRENT_STATUS": "T-Man On Site",
-    "LAST_UPDATE": 1797793247000,
-    "OUTAGE_START_TEXT": "2026-12-20T18:03:00Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T19:00:47Z",
-    "CURRENT_ETOR_TEXT": "2026-12-21T01:15:00Z"
+    "OUTAGE_ID": "433066",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802275000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802295000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:31:15Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:31:35Z",
+    "CURRENT_ETOR_TEXT": null
    },
    "geometry": {
-    "x": -13279970.530000001,
-    "y": 4263338.7531000003
+    "x": -13696676.497200001,
+    "y": 4682458.4892000034
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433082",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802442000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802443000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:34:02Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:34:03Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13814641.633299999,
+    "y": 5001154.7480999976
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433088",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802489000,
+    "EST_CUSTOMERS": 22,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802498000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:34:49Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:34:58Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13792927.282400001,
+    "y": 4910625.7009000033
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433121",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802635000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802639000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:37:15Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:37:19Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13779878.604800001,
+    "y": 4771580.0824000016
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433138",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802715000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802719000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:38:35Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:38:39Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13823789.1006,
+    "y": 4957279.3624000028
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433140",
+    "CURRENT_ETOR": 1797811200000,
+    "OUTAGE_START": 1797801087000,
+    "EST_CUSTOMERS": 205,
+    "OUTAGE_CAUSE": "REPAIR WIRE DWN",
+    "CREW_CURRENT_STATUS": "Awaiting Crew",
+    "LAST_UPDATE": 1797804367000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:11:27Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:06:07Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T00:00:00Z"
+   },
+   "geometry": {
+    "x": -13798423.7016,
+    "y": 4884620.7591999993
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433185",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803020000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803021000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:43:40Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:43:41Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13818190.1151,
+    "y": 5035660.4798000008
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433200",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803190000,
+    "EST_CUSTOMERS": 68,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804259000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:46:30Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:04:19Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13768712.9113,
+    "y": 5024162.7158999965
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433201",
+    "CURRENT_ETOR": 1797822900000,
+    "OUTAGE_START": 1797803214000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": null,
+    "CREW_CURRENT_STATUS": "T-Man Enroute",
+    "LAST_UPDATE": 1797803219000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:46:54Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:46:59Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T03:15:00Z"
+   },
+   "geometry": {
+    "x": -13595676.9264,
+    "y": 4537669.7832000032
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433220",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803331000,
+    "EST_CUSTOMERS": 56,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804209000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:48:51Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:03:29Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13689846.7553,
+    "y": 4648390.5153999999
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433235",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803556000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803561000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:52:36Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:52:41Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13683659.1724,
+    "y": 4647252.5658000037
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433241",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803675000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803679000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:54:35Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:54:39Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13822071.138,
+    "y": 4979642.9878999963
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433245",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803714000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803717000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:55:14Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:55:17Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13822109.7084,
+    "y": 4978779.7027999982
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433247",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803767000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803771000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:56:07Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:56:11Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13822496.0989,
+    "y": 4983518.9734999985
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433269",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797804122000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804127000,
+    "OUTAGE_START_TEXT": "2026-12-20T22:02:02Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:02:07Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13570577.3257,
+    "y": 4477198.9202999994
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433273",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797804244000,
+    "EST_CUSTOMERS": 4,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804248000,
+    "OUTAGE_START_TEXT": "2026-12-20T22:04:04Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:04:08Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13683733.3675,
+    "y": 4645920.932599999
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433275",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797804256000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804258000,
+    "OUTAGE_START_TEXT": "2026-12-20T22:04:16Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:04:18Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13820563.203600001,
+    "y": 4953555.4328999966
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433279",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797804363000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804366000,
+    "OUTAGE_START_TEXT": "2026-12-20T22:06:03Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:06:06Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13596494.309500001,
+    "y": 4621857.5604000017
    }
   },
   {
    "attributes": {
     "OUTAGE_ID": "432762",
-    "CURRENT_ETOR": null,
+    "CURRENT_ETOR": 1797806700000,
     "OUTAGE_START": 1797792790000,
     "EST_CUSTOMERS": 14,
-    "OUTAGE_CAUSE": null,
-    "CREW_CURRENT_STATUS": "T-Man Enroute",
-    "LAST_UPDATE": 1797792814000,
+    "OUTAGE_CAUSE": "DAMGE UG CABLE",
+    "CREW_CURRENT_STATUS": "Crew On Site",
+    "LAST_UPDATE": 1797796145000,
     "OUTAGE_START_TEXT": "2026-12-20T18:53:10Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T18:53:34Z",
-    "CURRENT_ETOR_TEXT": null
+    "LAST_UPDATE_TEXT": "2026-12-20T19:49:05Z",
+    "CURRENT_ETOR_TEXT": "2026-12-20T22:45:00Z"
    },
    "geometry": {
     "x": -13257950.0878,
     "y": 4208373.996299997
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432779",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797794820000,
+    "EST_CUSTOMERS": 3,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797795761000,
+    "OUTAGE_START_TEXT": "2026-12-20T19:27:00Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T19:42:41Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13795400.434700001,
+    "y": 4917543.8665999994
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432947",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797799831000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797799836000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:50:31Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T20:50:36Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13760007.803399999,
+    "y": 4840624.5826999992
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432955",
+    "CURRENT_ETOR": 1797813000000,
+    "OUTAGE_START": 1797799959000,
+    "EST_CUSTOMERS": 41,
+    "OUTAGE_CAUSE": "PATROLLING",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797803540000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:52:39Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:52:20Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T00:30:00Z"
+   },
+   "geometry": {
+    "x": -13333600.9859,
+    "y": 4374986.4496000037
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432965",
+    "CURRENT_ETOR": 1797816600000,
+    "OUTAGE_START": 1797800479000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "PATROLLING",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797802499000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:01:19Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:34:59Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T01:30:00Z"
+   },
+   "geometry": {
+    "x": -13580847.991900001,
+    "y": 4474126.6834999993
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432967",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797800452000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797800482000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:00:52Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:01:22Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13823975.9307,
+    "y": 4965449.2536000013
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432977",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797800580000,
+    "EST_CUSTOMERS": 120,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797801092000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:03:00Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:11:32Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13780376.0043,
+    "y": 5049567.5988999978
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432992",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797801441000,
+    "EST_CUSTOMERS": 40,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797801625000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:17:21Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:20:25Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13823948.952,
+    "y": 4937506.0261999965
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433015",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797799829000,
+    "EST_CUSTOMERS": 555,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802629000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:50:29Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:37:09Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13784670.4275,
+    "y": 4899774.5661000013
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433038",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802023000,
+    "EST_CUSTOMERS": 3,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802024000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:27:03Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:27:04Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13822927.9871,
+    "y": 4978397.6089999974
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433040",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802027000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802030000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:27:07Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:27:10Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13768510.8419,
+    "y": 5022922.4078999981
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433041",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802057000,
+    "EST_CUSTOMERS": 30,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802674000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:27:37Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:37:54Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13816734.0162,
+    "y": 5003394.4007999972
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433114",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802578000,
+    "EST_CUSTOMERS": 78,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803767000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:36:18Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:56:07Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13811343.5549,
+    "y": 4998360.5967999995
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433162",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802946000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802949000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:42:26Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:42:29Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13813726.609000001,
+    "y": 5000424.6281000003
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433177",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802994000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803001000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:43:14Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:43:21Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13817093.8389,
+    "y": 4948612.0433000028
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433194",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803076000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803081000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:44:36Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:44:41Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13826392.158500001,
+    "y": 4956076.1916999966
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433212",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803298000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803301000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:48:18Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:48:21Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13783875.469900001,
+    "y": 4999699.5359999985
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433219",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803327000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803331000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:48:47Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:48:51Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13686728.9165,
+    "y": 4646376.2914000005
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433231",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803496000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803501000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:51:36Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:51:41Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13823020.401700001,
+    "y": 4983087.4821999967
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433265",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803983000,
+    "EST_CUSTOMERS": 8,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804057000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:59:43Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:00:57Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13606452.1679,
+    "y": 4857747.8932000026
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433267",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797804109000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804115000,
+    "OUTAGE_START_TEXT": "2026-12-20T22:01:49Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:01:55Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13685881.5702,
+    "y": 4650977.3132999986
    }
   },
   {
@@ -675,110 +2241,992 @@
   },
   {
    "attributes": {
-    "OUTAGE_ID": "432721",
-    "CURRENT_ETOR": 1797822900000,
-    "OUTAGE_START": 1797786162000,
-    "EST_CUSTOMERS": 48,
-    "OUTAGE_CAUSE": "EMERG REPAIRS",
-    "CREW_CURRENT_STATUS": "Crew On Site",
-    "LAST_UPDATE": 1797793284000,
-    "OUTAGE_START_TEXT": "2026-12-20T17:02:42Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T19:01:24Z",
-    "CURRENT_ETOR_TEXT": "2026-12-21T03:15:00Z"
+    "OUTAGE_ID": "432797",
+    "CURRENT_ETOR": 1797810300000,
+    "OUTAGE_START": 1797796128000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797796347000,
+    "OUTAGE_START_TEXT": "2026-12-20T19:48:48Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T19:52:27Z",
+    "CURRENT_ETOR_TEXT": "2026-12-20T23:45:00Z"
    },
    "geometry": {
-    "x": -13590601.834800001,
-    "y": 4491791.126699999
+    "x": -13533320.5913,
+    "y": 4438052.9152999967
    }
   },
   {
    "attributes": {
-    "OUTAGE_ID": "432736",
-    "CURRENT_ETOR": 1797808500000,
-    "OUTAGE_START": 1797788506000,
+    "OUTAGE_ID": "432816",
+    "CURRENT_ETOR": 1797814800000,
+    "OUTAGE_START": 1797797333000,
     "EST_CUSTOMERS": 1,
     "OUTAGE_CAUSE": "PATROLLING",
     "CREW_CURRENT_STATUS": "T-Man On Site",
-    "LAST_UPDATE": 1797791587000,
-    "OUTAGE_START_TEXT": "2026-12-20T17:41:46Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T18:33:07Z",
-    "CURRENT_ETOR_TEXT": "2026-12-20T23:15:00Z"
+    "LAST_UPDATE": 1797804067000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:08:53Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:01:07Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T01:00:00Z"
    },
    "geometry": {
-    "x": -13546305.4893,
-    "y": 4413971.9616999999
+    "x": -13569137.172899999,
+    "y": 4490521.6933000013
    }
   },
   {
    "attributes": {
-    "OUTAGE_ID": "432619",
-    "CURRENT_ETOR": 1797798600000,
-    "OUTAGE_START": 1797753200000,
-    "EST_CUSTOMERS": 32,
-    "OUTAGE_CAUSE": "THRD PARTY",
-    "CREW_CURRENT_STATUS": "Crew Enroute",
-    "LAST_UPDATE": 1797777061000,
-    "OUTAGE_START_TEXT": "2026-12-20T07:53:20Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T14:31:01Z",
-    "CURRENT_ETOR_TEXT": "2026-12-20T20:30:00Z"
-   },
-   "geometry": {
-    "x": -13590604.7698,
-    "y": 4513970.3550999984
-   }
-  },
-  {
-   "attributes": {
-    "OUTAGE_ID": "432663",
-    "CURRENT_ETOR": 1797798600000,
-    "OUTAGE_START": 1797778360000,
-    "EST_CUSTOMERS": 17,
-    "OUTAGE_CAUSE": "PATROLLING",
-    "CREW_CURRENT_STATUS": "T-Man On Site",
-    "LAST_UPDATE": 1797792763000,
-    "OUTAGE_START_TEXT": "2026-12-20T14:52:40Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T18:52:43Z",
-    "CURRENT_ETOR_TEXT": "2026-12-20T20:30:00Z"
-   },
-   "geometry": {
-    "x": -13544531.248599999,
-    "y": 4652790.8077000007
-   }
-  },
-  {
-   "attributes": {
-    "OUTAGE_ID": "432717",
-    "CURRENT_ETOR": 1797822000000,
-    "OUTAGE_START": 1797785177000,
+    "OUTAGE_ID": "432842",
+    "CURRENT_ETOR": 1797829200000,
+    "OUTAGE_START": 1797797723000,
     "EST_CUSTOMERS": 1,
     "OUTAGE_CAUSE": "PATROLLING",
-    "CREW_CURRENT_STATUS": "T-Man On Site",
-    "LAST_UPDATE": 1797792606000,
-    "OUTAGE_START_TEXT": "2026-12-20T16:46:17Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T18:50:06Z",
-    "CURRENT_ETOR_TEXT": "2026-12-21T03:00:00Z"
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797800303000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:15:23Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T20:58:23Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T05:00:00Z"
    },
    "geometry": {
-    "x": -13311062.043099999,
-    "y": 4328917.7422000021
+    "x": -13591451.881999999,
+    "y": 4491941.1253999993
    }
   },
   {
    "attributes": {
-    "OUTAGE_ID": "432752",
-    "CURRENT_ETOR": 1797807600000,
-    "OUTAGE_START": 1797791636000,
+    "OUTAGE_ID": "432860",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797798671000,
+    "EST_CUSTOMERS": 91,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802664000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:31:11Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:37:44Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13811889.032,
+    "y": 4981819.7263000011
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432862",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797798180000,
+    "EST_CUSTOMERS": 12,
+    "OUTAGE_CAUSE": "TREE CONTACT",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803220000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:23:00Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:47:00Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13816518.840599999,
+    "y": 4940913.9438999966
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432928",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797799336000,
+    "EST_CUSTOMERS": 5,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797799421000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:42:16Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T20:43:41Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13809705.221099999,
+    "y": 4990277.9949000031
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432961",
+    "CURRENT_ETOR": 1797830100000,
+    "OUTAGE_START": 1797800314000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797800315000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:58:34Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T20:58:35Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T05:15:00Z"
+   },
+   "geometry": {
+    "x": -13611031.2663,
+    "y": 4596204.1695000008
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432968",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797797768000,
+    "EST_CUSTOMERS": 516,
+    "OUTAGE_CAUSE": "Awaiting Investigation",
+    "CREW_CURRENT_STATUS": "Awaiting Crew",
+    "LAST_UPDATE": 1797804195000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:16:08Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:03:15Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13821427.2443,
+    "y": 4955497.3246999979
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432974",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797800460000,
+    "EST_CUSTOMERS": 39,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797800852000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:01:00Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:07:32Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13765137.7588,
+    "y": 4936579.7564999983
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432983",
+    "CURRENT_ETOR": 1797821100000,
+    "OUTAGE_START": 1797801157000,
     "EST_CUSTOMERS": 1,
     "OUTAGE_CAUSE": null,
     "CREW_CURRENT_STATUS": "T-Man Enroute",
-    "LAST_UPDATE": 1797791639000,
-    "OUTAGE_START_TEXT": "2026-12-20T18:33:56Z",
-    "LAST_UPDATE_TEXT": "2026-12-20T18:33:59Z",
-    "CURRENT_ETOR_TEXT": "2026-12-20T23:00:00Z"
+    "LAST_UPDATE": 1797801162000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:12:37Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:12:42Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T02:45:00Z"
    },
    "geometry": {
-    "x": -13602402.0211,
-    "y": 4550573.9782000035
+    "x": -13610864.4109,
+    "y": 4505098.6916999966
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433004",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797801553000,
+    "EST_CUSTOMERS": 44,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804387000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:19:13Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:06:27Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13772161.806699999,
+    "y": 5029234.764200002
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433021",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797801790000,
+    "EST_CUSTOMERS": 5,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797801824000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:23:10Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:23:44Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13816704.7327,
+    "y": 5003658.5966999978
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433045",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802099000,
+    "EST_CUSTOMERS": 232,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802388000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:28:19Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:33:08Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13814106.9714,
+    "y": 5004558.1340000033
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433058",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797798307000,
+    "EST_CUSTOMERS": 659,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797804122000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:25:07Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:02:02Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13813421.8061,
+    "y": 5009234.4531999975
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433136",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802684000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802689000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:38:04Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:38:09Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13829026.996300001,
+    "y": 4960607.2694000006
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433139",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797801712000,
+    "EST_CUSTOMERS": 2239,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804318000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:21:52Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:05:18Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13823207.029300001,
+    "y": 4979918.7939999998
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433157",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802924000,
+    "EST_CUSTOMERS": 163,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803000000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:42:04Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:43:20Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13828169.234099999,
+    "y": 4960025.9420000017
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433163",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802946000,
+    "EST_CUSTOMERS": 6,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802949000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:42:26Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:42:29Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13813474.755199999,
+    "y": 5000396.4153999984
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433195",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803089000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803091000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:44:49Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:44:51Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13789315.956700001,
+    "y": 5015823.4341999963
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433202",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803230000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803231000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:47:10Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:47:11Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13815576.995099999,
+    "y": 4980053.2987999991
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433249",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803791000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803796000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:56:31Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:56:36Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13687188.5945,
+    "y": 4647302.7154000029
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433257",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803875000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803876000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:57:55Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:57:56Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13817450.9365,
+    "y": 4939799.2267000005
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433264",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803980000,
+    "EST_CUSTOMERS": 16,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803987000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:59:40Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:59:47Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13819660.988,
+    "y": 4977907.2082000002
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433276",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797804269000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804271000,
+    "OUTAGE_START_TEXT": "2026-12-20T22:04:29Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:04:31Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13572718.911699999,
+    "y": 4476206.9750000015
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433277",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797804259000,
+    "EST_CUSTOMERS": 9,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804288000,
+    "OUTAGE_START_TEXT": "2026-12-20T22:04:19Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:04:48Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13707983.5789,
+    "y": 4723909.439000003
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432782",
+    "CURRENT_ETOR": 1797813900000,
+    "OUTAGE_START": 1797795540000,
+    "EST_CUSTOMERS": 143,
+    "OUTAGE_CAUSE": "EMERG REPAIRS",
+    "CREW_CURRENT_STATUS": "Crew Enroute",
+    "LAST_UPDATE": 1797802173000,
+    "OUTAGE_START_TEXT": "2026-12-20T19:39:00Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:29:33Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T00:45:00Z"
+   },
+   "geometry": {
+    "x": -13635766.491700001,
+    "y": 4534275.5802000016
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432959",
+    "CURRENT_ETOR": 1797836400000,
+    "OUTAGE_START": 1797800160000,
+    "EST_CUSTOMERS": 243,
+    "OUTAGE_CAUSE": "PATROLLING",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797804170000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:56:00Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:02:50Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T07:00:00Z"
+   },
+   "geometry": {
+    "x": -13504464.5286,
+    "y": 4582139.3241000026
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432969",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797800513000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797800516000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:01:53Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:01:56Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13812352.076400001,
+    "y": 4946020.7340999991
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432987",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797800940000,
+    "EST_CUSTOMERS": 404,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797801338000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:09:00Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:15:38Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13823315.6701,
+    "y": 4906338.5468000025
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433016",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797801610000,
+    "EST_CUSTOMERS": 101,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797804115000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:20:10Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:01:55Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13774055.5328,
+    "y": 4793242.0878000036
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433019",
+    "CURRENT_ETOR": 1797815700000,
+    "OUTAGE_START": 1797801746000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797801749000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:22:26Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:22:29Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T01:15:00Z"
+   },
+   "geometry": {
+    "x": -13545937.4801,
+    "y": 4772983.514700003
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433020",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797801660000,
+    "EST_CUSTOMERS": 56,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797801965000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:21:00Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:26:05Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13776617.8309,
+    "y": 4924914.3671000004
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433039",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802027000,
+    "EST_CUSTOMERS": 13,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802684000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:27:07Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:38:04Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13777673.396600001,
+    "y": 4802452.2470000014
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433193",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803056000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803061000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:44:16Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:44:21Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13787922.8675,
+    "y": 5003563.4667999968
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433203",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803235000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803236000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:47:15Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:47:16Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13750616.1483,
+    "y": 4994188.1621999964
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433215",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803317000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803321000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:48:37Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:48:41Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13749825.6197,
+    "y": 4819451.5700000003
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433234",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803537000,
+    "EST_CUSTOMERS": 4241,
+    "OUTAGE_CAUSE": "EMERG REPAIRS",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804371000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:52:17Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:06:11Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13557502.952,
+    "y": 4396458.9089000002
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433240",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803668000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803672000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:54:28Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:54:32Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13684203.4991,
+    "y": 4641442.0559
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433242",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803698000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803701000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:54:58Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:55:01Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13687975.577399999,
+    "y": 4647485.8989999965
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432784",
+    "CURRENT_ETOR": 1797811200000,
+    "OUTAGE_START": 1797795675000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "PATROLLING",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797799151000,
+    "OUTAGE_START_TEXT": "2026-12-20T19:41:15Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T20:39:11Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T00:00:00Z"
+   },
+   "geometry": {
+    "x": -13581354.5781,
+    "y": 4517731.7858999968
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432801",
+    "CURRENT_ETOR": 1797808500000,
+    "OUTAGE_START": 1797796844000,
+    "EST_CUSTOMERS": 2,
+    "OUTAGE_CAUSE": "EMERG REPAIRS",
+    "CREW_CURRENT_STATUS": "Awaiting Crew",
+    "LAST_UPDATE": 1797799026000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:00:44Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T20:37:06Z",
+    "CURRENT_ETOR_TEXT": "2026-12-20T23:15:00Z"
+   },
+   "geometry": {
+    "x": -13246566.5013,
+    "y": 4202235.1171000004
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432853",
+    "CURRENT_ETOR": 1797819300000,
+    "OUTAGE_START": 1797798313000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "PATROLLING",
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "LAST_UPDATE": 1797800560000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:25:13Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:02:40Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T02:15:00Z"
+   },
+   "geometry": {
+    "x": -13586077.021400001,
+    "y": 4517870.3365999982
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432939",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797799592000,
+    "EST_CUSTOMERS": 3,
+    "OUTAGE_CAUSE": "TREE CONTACT",
+    "CREW_CURRENT_STATUS": "Awaiting Crew",
+    "LAST_UPDATE": 1797802479000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:46:32Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:34:39Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13649546.010400001,
+    "y": 4712643.8474999964
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432948",
+    "CURRENT_ETOR": 1797824700000,
+    "OUTAGE_START": 1797799830000,
+    "EST_CUSTOMERS": 54,
+    "OUTAGE_CAUSE": null,
+    "CREW_CURRENT_STATUS": "T-Man Enroute",
+    "LAST_UPDATE": 1797799851000,
+    "OUTAGE_START_TEXT": "2026-12-20T20:50:30Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T20:50:51Z",
+    "CURRENT_ETOR_TEXT": "2026-12-21T03:45:00Z"
+   },
+   "geometry": {
+    "x": -13628207.862599999,
+    "y": 4544867.7167000026
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "432976",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797800975000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "T-Man Enroute",
+    "LAST_UPDATE": 1797800977000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:09:35Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:09:37Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13826729.4475,
+    "y": 4956441.6481000036
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433000",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797801550000,
+    "EST_CUSTOMERS": 46,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "T-Man Enroute",
+    "LAST_UPDATE": 1797801555000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:19:10Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:19:15Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13652908.295,
+    "y": 4716124.0359999985
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433031",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797801780000,
+    "EST_CUSTOMERS": 465,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803566000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:23:00Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:52:46Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13817004.333000001,
+    "y": 5002379.2212999985
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433070",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802355000,
+    "EST_CUSTOMERS": 11,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803446000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:32:35Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:50:46Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13695089.145399999,
+    "y": 4646615.8557000011
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433072",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802020000,
+    "EST_CUSTOMERS": 552,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802388000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:27:00Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:33:08Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13756569.7433,
+    "y": 5055340.8202000037
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433152",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797802904000,
+    "EST_CUSTOMERS": 28,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797802914000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:41:44Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:41:54Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13788613.148,
+    "y": 5016758.5886000022
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433233",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803535000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": null,
+    "CREW_CURRENT_STATUS": "T-Man Enroute",
+    "LAST_UPDATE": 1797803540000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:52:15Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:52:20Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13585869.6109,
+    "y": 4434573.5606999993
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433262",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803927000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": null,
+    "CREW_CURRENT_STATUS": "T-Man Enroute",
+    "LAST_UPDATE": 1797803931000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:58:47Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:58:51Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13550224.015900001,
+    "y": 4761834.4029999971
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433263",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797803964000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797803966000,
+    "OUTAGE_START_TEXT": "2026-12-20T21:59:24Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T21:59:26Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13822335.2051,
+    "y": 4983312.4047000036
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433271",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797804164000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804168000,
+    "OUTAGE_START_TEXT": "2026-12-20T22:02:44Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:02:48Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13802485.089,
+    "y": 4982516.3522000015
+   }
+  },
+  {
+   "attributes": {
+    "OUTAGE_ID": "433272",
+    "CURRENT_ETOR": null,
+    "OUTAGE_START": 1797804212000,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_CAUSE": "STORM",
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "LAST_UPDATE": 1797804213000,
+    "OUTAGE_START_TEXT": "2026-12-20T22:03:32Z",
+    "LAST_UPDATE_TEXT": "2026-12-20T22:03:33Z",
+    "CURRENT_ETOR_TEXT": null
+   },
+   "geometry": {
+    "x": -13748801.1884,
+    "y": 4994989.181599997
    }
   }
  ]
